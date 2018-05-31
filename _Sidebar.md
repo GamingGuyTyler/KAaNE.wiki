@@ -15,3 +15,5 @@
 [Simon Says, Who's on First and Memory](https://github.com/GamingGuyTyler/KAaNE/wiki/Simon-Says,-Who's-on-First-and-Memory)
 
 [Morse Code, Complicated Wires and Wire Sequences](https://github.com/GamingGuyTyler/KAaNE/wiki/Morse-Code,-Complicated-Wires-and-Wire-Sequences)
+
+[Mazes, Passwords and Needy Modules](https://github.com/GamingGuyTyler/KAaNE/wiki/Mazes,-Passwords-and-Needy-Modules)
