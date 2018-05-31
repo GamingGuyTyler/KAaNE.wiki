@@ -18,4 +18,6 @@
 
 [Mazes, Passwords and Needy Modules](https://github.com/GamingGuyTyler/KAaNE/wiki/Mazes,-Passwords-and-Needy-Modules)
 
+***
+
 ### [Appendix](https://github.com/GamingGuyTyler/KAaNE/wiki/Appendix)
